@@ -1,3 +1,5 @@
+
+
 # pick
 
 [![crates.io](https://img.shields.io/crates/v/pick-cli?color=orange&label=crates.io)](https://crates.io/crates/pick-cli)
@@ -166,7 +168,7 @@ pick -f events.jsonl 'timestamp' --stream
 | `-o, --output <format>` | Output format (`json`, `yaml`, `toml`) |
 | `-f, --file <path>` | Read from file instead of stdin |
 | `--json` | Output result as JSON |
-| `--raw` | Output without trailing newline |
+| `--raw` | Output strings without quotes |
 | `-1, --first` | Only output first result |
 | `--lines` | Output array elements one per line |
 | `-d, --default <value>` | Default value if selector doesn't match |
